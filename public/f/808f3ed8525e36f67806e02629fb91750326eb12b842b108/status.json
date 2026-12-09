@@ -1,12 +1,14 @@
 {
-  "generated": "2026-12-08T13:58:15.016002-05:00",
-  "count": 1409,
+  "generated": "2026-12-09T06:54:33.849738-05:00",
+  "count": 1397,
   "cancelled": 10,
   "sources": {
-    "oh-my-rockness": 1395
+    "oh-my-rockness": 0
   },
   "notes": {
     "source_access": "The complete paginated schedule is read through a public text representation because the source site blocks automated requests."
   },
-  "errors": {}
+  "errors": {
+    "oh-my-rockness": "Client error '401 Unauthorized' for url 'https://r.jina.ai/https://www.ohmyrockness.com/shows?page=1'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401"
+  }
 }
