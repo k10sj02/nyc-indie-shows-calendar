@@ -1,12 +1,14 @@
 {
-  "generated": "2026-12-20T16:52:18.227355-05:00",
+  "generated": "2026-12-21T01:09:16.302415-05:00",
   "count": 1328,
-  "cancelled": 54,
+  "cancelled": 12,
   "sources": {
-    "oh-my-rockness": 1329
+    "oh-my-rockness": 0
   },
   "notes": {
     "source_access": "The complete paginated schedule is read through a public text representation because the source site blocks automated requests."
   },
-  "errors": {}
+  "errors": {
+    "oh-my-rockness": "Oh My Rockness page 1 contained no show listings after 3 attempts"
+  }
 }
