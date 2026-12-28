@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:17:37.976877-05:00",
+  "updated": "2026-12-28T17:54:18.172294-05:00",
   "events": {
     "796de20e9459b29116af76d4d60c@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -244,14 +244,14 @@
     "1d8cd9b19381f0f5b852c72267fd@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "482486",
-      "title": "Dylan Brady + Nick Leon",
+      "title": "Dylan Brady + Nick Leon + monica.com",
       "start": "2026-12-30T22:30:00-05:00",
       "end": null,
       "venue": "Elsewhere",
       "address": "Elsewhere, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/482486-dylan-brady-nick-leon-elsewhere",
+      "url": "https://www.ohmyrockness.com/shows/482486-dylan-brady-nick-leon-monica-com-elsewhere",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -334,14 +334,14 @@
     "37c7675924fd822e426213f9284f@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483421",
-      "title": "More Eaze + Maximilian Gordon",
+      "title": "More Eaze + Maximilian Gordon + Zachary Mezzo",
       "start": "2026-12-30T19:00:00-05:00",
       "end": null,
       "venue": "Night Club 101",
       "address": "Night Club 101, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483421-more-eaze-maximilian-gordon-night-club-101",
+      "url": "https://www.ohmyrockness.com/shows/483421-more-eaze-maximilian-gordon-zachary-mezzo-night-club-101",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -552,6 +552,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/478857-william-black-sportmode-echod-brooklyn-steel",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "42af619f9451ee7bdaa2a376b087@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484503",
+      "title": "Daniel Fishkin + Femi Shonuga Fleming + Emergency Tiara + Love Technique (DJ)",
+      "start": "2026-12-31T20:00:00-05:00",
+      "end": null,
+      "venue": "Dada",
+      "address": "Dada, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484503-daniel-fishkin-femi-shonuga-fleming-emergency-tiara-love-technique-dj-dada",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -994,14 +1009,14 @@
     "79408f4a5bebe4e99bd7a4df6ec6@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "481935",
-      "title": "Polo & Pan",
+      "title": "Polo & Pan + Emanuel Satie + Jenia Tarsol",
       "start": "2027-01-01T23:00:00-05:00",
       "end": null,
       "venue": "Knockdown Center",
       "address": "Knockdown Center, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/481935-polo-pan-knockdown-center",
+      "url": "https://www.ohmyrockness.com/shows/481935-polo-pan-emanuel-satie-jenia-tarsol-knockdown-center",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -1108,6 +1123,21 @@
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483619-m-o-t-o-liquids-nancy-last-touch-trans-pecos",
       "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "fecea5c4d8aac03fa1a66766f445@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484505",
+      "title": "Burn Kit + Cocaine Mitch + Juniper + Remedies + Nexus Canvas",
+      "start": "2027-01-01T20:00:00-05:00",
+      "end": null,
+      "venue": "Wonderville",
+      "address": "Wonderville, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484505-burn-kit-cocaine-mitch-juniper-remedies-nexus-canvas-wonderville",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1306,6 +1336,36 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "ed1689f1c2304f8f75cfb7507fee@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484499",
+      "title": "Samer Ghadry (Sound Meditation)",
+      "start": "2027-01-02T19:00:00-05:00",
+      "end": null,
+      "venue": "Public Records",
+      "address": "Public Records, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484499-samer-ghadry-sound-meditation-public-records",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a26e37902b39cf0333b540ea594e@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484490",
+      "title": "Dal Pond + Frontlawn",
+      "start": "2027-01-02T18:30:00-05:00",
+      "end": null,
+      "venue": "Stone Circle Theatre",
+      "address": "Stone Circle Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484490-dal-pond-frontlawn-stone-circle-theatre",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "3c1e2e879c0564fbd54fce8b2d80@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484047",
@@ -1422,7 +1482,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484351-ira-glass-the-bell-house",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1467,7 +1527,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484382-sie-canela-madi-task-gentle-men-sarah-cowan-arlene-s-grocery",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -1591,21 +1651,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "5c0e3e1551f8cf9499d78ed883ef@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "476157",
-      "title": "John Mulaney",
-      "start": "2027-01-08T22:00:00-05:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/476157-john-mulaney-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "91ef0156745a74aa1b3e11bfcd51@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "476156",
@@ -1617,6 +1662,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/476156-john-mulaney-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "5c0e3e1551f8cf9499d78ed883ef@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "476157",
+      "title": "John Mulaney",
+      "start": "2027-01-08T22:00:00-05:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/476157-john-mulaney-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -2172,7 +2232,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482309-waiver-sunday-morning-wormbound-pursuit-standoffish-gold-sounds",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -2217,7 +2277,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483960-lilah-larson-infinite-jess-hecht-shafiee-stanley-cassandra-jenkins-union-pool",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -2491,6 +2551,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "b00d2819aef5b5438a9e12c8ac29@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484494",
+      "title": "Skeeter de Milo + Hand's First + Loudeye + The Marionettes",
+      "start": "2027-01-14T18:30:00-05:00",
+      "end": null,
+      "venue": "Bar Freda",
+      "address": "Bar Freda, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484494-skeeter-de-milo-hand-s-first-loudeye-the-marionettes-bar-freda",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "242b25464ce8d10d12822ea836f1@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "478247",
@@ -2641,6 +2716,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "75224ce81e82e6e7c4dad5f90d45@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484495",
+      "title": "Aster Drewe & Felix Ambach + Magdi Hazaa + Jules Rivera + Pearl Emerson + Alana Amore & Caylie Davis",
+      "start": "2027-01-14T18:00:00-05:00",
+      "end": null,
+      "venue": "Stone Circle Theatre",
+      "address": "Stone Circle Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484495-aster-drewe-felix-ambach-magdi-hazaa-jules-rivera-pearl-emerson-alana-amore-caylie-davis-stone-circle-theatre",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "f6eff4f389999fcfe45423193af8@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "478930",
@@ -2731,21 +2821,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "b9c99eda6c4135f2c0b95fc8aad1@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "481327",
-      "title": "Dafnis Prieto Si o Si Quartet + Steven Bernstein + Andrew Cyrille + Gretchen Parlato + Cheryl Durongpisitkul",
-      "start": "2027-01-15T18:00:00-05:00",
-      "end": null,
-      "venue": "City Winery",
-      "address": "City Winery, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/481327-dafnis-prieto-si-o-si-quartet-steven-bernstein-andrew-cyrille-gretchen-parlato-cheryl-durongpisitkul-city-winery",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "74fd401fca2ff30977dd166dc128@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "481328",
@@ -2757,6 +2832,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481328-linda-sikhakhane-allison-miller-s-boom-tic-boom-jeremy-cunningham-candice-hoyes-alan-braufman-city-winery",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "b9c99eda6c4135f2c0b95fc8aad1@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "481327",
+      "title": "Dafnis Prieto Si o Si Quartet + Steven Bernstein + Andrew Cyrille + Gretchen Parlato + Cheryl Durongpisitkul",
+      "start": "2027-01-15T18:00:00-05:00",
+      "end": null,
+      "venue": "City Winery",
+      "address": "City Winery, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/481327-dafnis-prieto-si-o-si-quartet-steven-bernstein-andrew-cyrille-gretchen-parlato-cheryl-durongpisitkul-city-winery",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -2776,21 +2866,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "103349d76e2d2809498806ca14b2@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483561",
-      "title": "Cam Girl + Ka Wai + Nari",
-      "start": "2027-01-15T22:30:00-05:00",
-      "end": null,
-      "venue": "Elsewhere",
-      "address": "Elsewhere, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483561-cam-girl-ka-wai-nari-elsewhere",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "0e2a87f3707f400c518f92989554@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483247",
@@ -2802,6 +2877,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483247-boolymon-perubaby-elsewhere",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "103349d76e2d2809498806ca14b2@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "483561",
+      "title": "Cam Girl + Ka Wai + Nari",
+      "start": "2027-01-15T22:30:00-05:00",
+      "end": null,
+      "venue": "Elsewhere",
+      "address": "Elsewhere, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/483561-cam-girl-ka-wai-nari-elsewhere",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -2892,7 +2982,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482086-john-davis-and-the-cicadas-peter-hughes-main-drag-music",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -2967,7 +3057,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481330-dave-harrington-s-pranksters-east-billy-mohler-george-burton-the-cosmic-tones-research-trio-elsa-nilsson-adam-schatz-s-civil-engineering-nublu",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -3151,21 +3241,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "072a31bc9d2d41f4ad2557997f32@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "480080",
-      "title": "Winter Jazzfest",
-      "start": "2027-01-16T18:00:00-05:00",
-      "end": null,
-      "venue": "Brooklyn Bowl",
-      "address": "Brooklyn Bowl, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/480080-winter-jazzfest-brooklyn-bowl",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "ee56b4f0e598038f8fee6e47959e@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "481332",
@@ -3178,6 +3253,21 @@
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481332-the-nth-power-gary-bartz-the-sun-ra-arkestra-the-messthetics-james-brandon-lewis-dana-and-alden-sam-fribush-organ-trio-brooklyn-bowl",
       "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "072a31bc9d2d41f4ad2557997f32@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "480080",
+      "title": "Winter Jazzfest",
+      "start": "2027-01-16T18:00:00-05:00",
+      "end": null,
+      "venue": "Brooklyn Bowl",
+      "address": "Brooklyn Bowl, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/480080-winter-jazzfest-brooklyn-bowl",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -3327,6 +3417,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481758-nicole-moudaber-pacha-new-york",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "be6e64bb140cb5612ec0368f56ac@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484489",
+      "title": "Tal Castle + Reading + The Speeches",
+      "start": "2027-01-16T19:30:00-05:00",
+      "end": null,
+      "venue": "Ridgewood Democratic Club",
+      "address": "Ridgewood Democratic Club, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484489-tal-castle-reading-the-speeches-ridgewood-democratic-club",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -3511,21 +3616,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "601d535e0a480930f62d540e032e@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483567",
-      "title": "Late Cambrian + Bull Thieves + Zapbeetle",
-      "start": "2027-01-17T20:00:00-05:00",
-      "end": null,
-      "venue": "Mercury Lounge",
-      "address": "Mercury Lounge, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483567-late-cambrian-bull-thieves-zapbeetle-mercury-lounge",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "5e03627c9cccf8f7b2a7189d3358@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483134",
@@ -3537,6 +3627,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483134-lindsay-brockington-crys-mercury-lounge",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "601d535e0a480930f62d540e032e@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "483567",
+      "title": "Late Cambrian + Bull Thieves + Zapbeetle",
+      "start": "2027-01-17T20:00:00-05:00",
+      "end": null,
+      "venue": "Mercury Lounge",
+      "address": "Mercury Lounge, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/483567-late-cambrian-bull-thieves-zapbeetle-mercury-lounge",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -3627,7 +3732,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484462-star-80-casters-lena-bartels-cooper-naess-cassette",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -3717,7 +3822,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483622-clover-lynn-the-wild-shoats-emily-frembgen-berlin",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -3991,6 +4096,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "6c41080babc3b03b636dd79fe533@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484504",
+      "title": "Kelly Moran",
+      "start": "2027-01-21T18:30:00-05:00",
+      "end": null,
+      "venue": "Guggenheim Museum",
+      "address": "Guggenheim Museum, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484504-kelly-moran-guggenheim-museum",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "280cf750caba6848eff301b280e3@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483364",
@@ -4096,21 +4216,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "274c875104f66174608cc1b78ca9@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484021",
-      "title": "Cooper Moore + Laura Elliott + Globe",
-      "start": "2027-01-22T19:00:00-05:00",
-      "end": null,
-      "venue": "Elsewhere",
-      "address": "Elsewhere, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484021-cooper-moore-laura-elliott-globe-elsewhere",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "3a5dec661a44d11c7c4592bce305@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484201",
@@ -4122,6 +4227,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484201-shabazz-palaces-elsewhere",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "274c875104f66174608cc1b78ca9@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484021",
+      "title": "Cooper Moore + Laura Elliott + Globe",
+      "start": "2027-01-22T19:00:00-05:00",
+      "end": null,
+      "venue": "Elsewhere",
+      "address": "Elsewhere, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484021-cooper-moore-laura-elliott-globe-elsewhere",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -4276,6 +4396,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "00bfb24a758ea913aa8a2ca2dd02@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484493",
+      "title": "Nett + Darsie",
+      "start": "2027-01-22T18:00:00-05:00",
+      "end": null,
+      "venue": "Stone Circle Theatre",
+      "address": "Stone Circle Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484493-nett-darsie-stone-circle-theatre",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "dafd9a9c70238b86229c1a3331df@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483278",
@@ -4347,6 +4482,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483583-carpool-the-big-easy-ssa-lin-beverly-marsh-alphaville",
+      "description": "Free show",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "2b20686cab4d85aa022de4f32d8c@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484261",
+      "title": "Or Best Offer + Asher White + Crate",
+      "start": "2027-01-23T22:00:00-05:00",
+      "end": null,
+      "venue": "Baby's All Right",
+      "address": "Baby's All Right, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484261-or-best-offer-asher-white-crate-baby-s-all-right",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -4362,21 +4512,6 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/479098-horsepower-baby-s-all-right",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2b20686cab4d85aa022de4f32d8c@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484261",
-      "title": "Or Best Offer + Asher White + Crate",
-      "start": "2027-01-23T22:00:00-05:00",
-      "end": null,
-      "venue": "Baby's All Right",
-      "address": "Baby's All Right, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484261-or-best-offer-asher-white-crate-baby-s-all-right",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -5097,7 +5232,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/478883-eliana-glass-wendy-eisenberg-bowery-ballroom",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -5206,6 +5341,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "6f27500a2909a0f4d4bb9009553a@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "478882",
+      "title": "Joshua Idehen",
+      "start": "2027-01-28T21:30:00-05:00",
+      "end": null,
+      "venue": "Baby's All Right",
+      "address": "Baby's All Right, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/478882-joshua-idehen-baby-s-all-right",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "7f76a5e369b3cb29fc4cc001381a@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "480363",
@@ -5217,7 +5367,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/480363-star-moles-sam-and-louise-sullivan-baby-s-all-right",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -5292,6 +5442,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482993-j-ember-that-graduate-elsewhere",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "cd397ea8f1b14cec3878825778fb@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484488",
+      "title": "Loosey + SUO + Weegee + Highliter Rabies",
+      "start": "2027-01-28T19:00:00-05:00",
+      "end": null,
+      "venue": "Home Sweet Home",
+      "address": "Home Sweet Home, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484488-loosey-suo-weegee-highliter-rabies-home-sweet-home",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -5413,6 +5578,21 @@
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484461-juliana-huxtable-jasss-signal",
       "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3a8cca27e3e903aa5bb471b1c79e@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484492",
+      "title": "Keizo Fish",
+      "start": "2027-01-28T19:00:00-05:00",
+      "end": null,
+      "venue": "Stone Circle Theatre",
+      "address": "Stone Circle Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484492-keizo-fish-stone-circle-theatre",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -5802,7 +5982,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482525-bronwyn-bleecker-bell",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -5847,6 +6027,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482876-conrad-taylor-elsewhere",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "fef4e0ca16604fe0ce4841a495ea@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484498",
+      "title": "Paul Spring + Maya Donovan",
+      "start": "2027-01-30T19:00:00-05:00",
+      "end": null,
+      "venue": "Elsewhere",
+      "address": "Elsewhere, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484498-paul-spring-maya-donovan-elsewhere",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -5926,6 +6121,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "8bd256b83c4b5473c52c0defd885@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484500",
+      "title": "Midnight Magic",
+      "start": "2027-01-30T22:30:00-05:00",
+      "end": null,
+      "venue": "Night Club 101",
+      "address": "Night Club 101, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484500-midnight-magic-night-club-101",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "db8f443b2c88e6b32ff13f3f49dd@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "481725",
@@ -5952,7 +6162,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483849-tar-kendra-mckinley-public-records",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -6178,6 +6388,21 @@
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484377-all-my-x-s-greenstreets-allie-tamburello-mercury-lounge",
       "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "b963107d3009256c4d910bd234e8@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484491",
+      "title": "Carrie's Fantasy + Ashcan Orchestra + Sprat",
+      "start": "2027-01-31T19:00:00-05:00",
+      "end": null,
+      "venue": "Stone Circle Theatre",
+      "address": "Stone Circle Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484491-carrie-s-fantasy-ashcan-orchestra-sprat-stone-circle-theatre",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -6466,6 +6691,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "051d2e2e86bcd9d75d32c4e882c1@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484497",
+      "title": "Chamaera + G.O.M.A. + nocturnal.you",
+      "start": "2027-02-04T18:00:00-05:00",
+      "end": null,
+      "venue": "Stone Circle Theatre",
+      "address": "Stone Circle Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484497-chamaera-g-o-m-a-nocturnal-you-stone-circle-theatre",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "853333d42e2770281baa3f040589@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484456",
@@ -6492,7 +6732,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482520-joshua-jensen-union-pool",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -6631,21 +6871,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "53563a284b9153764aa64812fffa@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "479126",
-      "title": "Marian Hill + Terror Jr",
-      "start": "2027-02-05T19:00:00-05:00",
-      "end": null,
-      "venue": "Elsewhere",
-      "address": "Elsewhere, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/479126-marian-hill-terror-jr-elsewhere",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "84185e87bc9de99d23c9c26cc9d3@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "482992",
@@ -6657,6 +6882,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482992-armlock-elsewhere",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "53563a284b9153764aa64812fffa@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "479126",
+      "title": "Marian Hill + Terror Jr",
+      "start": "2027-02-05T19:00:00-05:00",
+      "end": null,
+      "venue": "Elsewhere",
+      "address": "Elsewhere, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/479126-marian-hill-terror-jr-elsewhere",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -6702,7 +6942,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481318-zack-fox-dj-delish-venom-rei-knockdown-center",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -7201,21 +7441,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "93a15b562900b6d5f026090a4a6d@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "478520",
-      "title": "Cautious Clay",
-      "start": "2027-02-07T22:00:00-05:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/478520-cautious-clay-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "5823797d2b831d8714b24cd4c4b4@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "478519",
@@ -7231,6 +7456,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "93a15b562900b6d5f026090a4a6d@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "478520",
+      "title": "Cautious Clay",
+      "start": "2027-02-07T22:00:00-05:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/478520-cautious-clay-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "9311a6978e4cee3a843ec18399b3@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483423",
@@ -7242,7 +7482,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483423-helado-negro-so-percussion-kate-stables-of-this-is-the-kit-le-poisson-rouge",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -7452,7 +7692,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/479252-bad-suns-irving-plaza",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -7726,6 +7966,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "3300ab2fd22b82e9c9280d699638@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484496",
+      "title": "Blue Dust Archive + Cleo Walks Through Glass + Blums",
+      "start": "2027-02-11T19:00:00-05:00",
+      "end": null,
+      "venue": "Stone Circle Theatre",
+      "address": "Stone Circle Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484496-blue-dust-archive-cleo-walks-through-glass-blums-stone-circle-theatre",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "18791460753e387339986bfe8df7@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "478819",
@@ -7977,7 +8232,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483489-merzbow-bill-orcutt-wendy-eisenberg-ava-mendoza-shane-parish-charmaine-lee-powerhouse-arts",
-      "description": "All Ages",
+      "description": "Free show; All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -8041,21 +8296,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "244a87937ee623e3fc1c8478cfcb@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "482560",
-      "title": "Cautious Clay",
-      "start": "2027-02-13T20:00:00-05:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/482560-cautious-clay-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "811db8e9b29d3891b25096d7d3d3@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "482561",
@@ -8067,6 +8307,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482561-cautious-clay-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "244a87937ee623e3fc1c8478cfcb@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "482560",
+      "title": "Cautious Clay",
+      "start": "2027-02-13T20:00:00-05:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/482560-cautious-clay-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -8202,7 +8457,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483490-godspeed-you-black-emperor-raven-chacon-pegg-powerhouse-arts",
-      "description": "Free show; All Ages",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -8281,21 +8536,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "ce4bc186696f1775862b9fb9b465@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "482562",
-      "title": "Cautious Clay",
-      "start": "2027-02-14T20:00:00-05:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/482562-cautious-clay-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "a276376e7edfdec2980e8e0a7441@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "482563",
@@ -8307,6 +8547,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482563-cautious-clay-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ce4bc186696f1775862b9fb9b465@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "482562",
+      "title": "Cautious Clay",
+      "start": "2027-02-14T20:00:00-05:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/482562-cautious-clay-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -8727,7 +8982,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482072-strings-from-paris-aaron-paris-racket",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -8851,6 +9106,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "7b95be17cdc1bca876c993d525a8@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "482417",
+      "title": "Purity Ring (DJ Set) + Swordes (DJ Set)",
+      "start": "2027-02-19T22:30:00-05:00",
+      "end": null,
+      "venue": "Elsewhere",
+      "address": "Elsewhere, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/482417-purity-ring-dj-set-swordes-dj-set-elsewhere",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "6941b5a619871152f5cdc6f8a9a9@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484338",
@@ -8877,21 +9147,6 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/480343-ikkimel-elsewhere",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "7b95be17cdc1bca876c993d525a8@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "482417",
-      "title": "Purity Ring (DJ Set) + Swordes (DJ Set)",
-      "start": "2027-02-19T22:30:00-05:00",
-      "end": null,
-      "venue": "Elsewhere",
-      "address": "Elsewhere, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/482417-purity-ring-dj-set-swordes-dj-set-elsewhere",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -8952,7 +9207,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/479709-youth-fountain-not-my-weekend-market-hotel",
-      "description": "Free show; All Ages",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -9477,7 +9732,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484446-quickly-quickly-baby-s-all-right",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -9586,21 +9841,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "c29dd4c93354a7c6026752523aaf@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "480956",
-      "title": "Zach Seabaugh",
-      "start": "2027-02-23T21:00:00-05:00",
-      "end": null,
-      "venue": "Mercury Lounge",
-      "address": "Mercury Lounge, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/480956-zach-seabaugh-mercury-lounge",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "36ea82111d97b1502182b93bfaf7@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483133",
@@ -9612,6 +9852,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483133-low-gap-jack-barksdale-tori-miller-mercury-lounge",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "c29dd4c93354a7c6026752523aaf@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "480956",
+      "title": "Zach Seabaugh",
+      "start": "2027-02-23T21:00:00-05:00",
+      "end": null,
+      "venue": "Mercury Lounge",
+      "address": "Mercury Lounge, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/480956-zach-seabaugh-mercury-lounge",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -9631,21 +9886,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "f6ca5c61f757a87b4014a16d2d99@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484125",
-      "title": "esperanza spalding",
-      "start": "2027-02-24T18:00:00-05:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484125-esperanza-spalding-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "f2d9fbfe4c3f9a700541a5c838ae@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484126",
@@ -9657,6 +9897,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484126-esperanza-spalding-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f6ca5c61f757a87b4014a16d2d99@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484125",
+      "title": "esperanza spalding",
+      "start": "2027-02-24T18:00:00-05:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484125-esperanza-spalding-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -9702,7 +9957,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481487-misc-pizza-guy-austin-the-bamboozlers-an-ugly-death-hart-bar",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -9811,21 +10066,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "9ae59cc8026c99685865a9d12907@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484127",
-      "title": "esperanza spalding",
-      "start": "2027-02-25T18:00:00-05:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484127-esperanza-spalding-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "50cc3a2bbcf8eb7d650102e5125c@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484128",
@@ -9837,6 +10077,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484128-esperanza-spalding-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "9ae59cc8026c99685865a9d12907@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484127",
+      "title": "esperanza spalding",
+      "start": "2027-02-25T18:00:00-05:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484127-esperanza-spalding-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -10227,7 +10482,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484120-esperanza-spalding-blue-note",
-      "description": "All Ages",
+      "description": "Free show; All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -10351,21 +10606,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "2bf981691c60087b57dc9e5d6ca9@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "476471",
-      "title": "James McVinnie + Eliza McCarthy",
-      "start": "2027-02-27T12:00:00-05:00",
-      "end": null,
-      "venue": "Metropolitan Museum of Art",
-      "address": "Metropolitan Museum of Art, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/476471-james-mcvinnie-eliza-mccarthy-metropolitan-museum-of-art",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "5cea3a9e9970a395926bcef6d3ae@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "480143",
@@ -10377,6 +10617,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/480143-james-mcvinnie-eliza-mccarthy-metropolitan-museum-of-art",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "2bf981691c60087b57dc9e5d6ca9@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "476471",
+      "title": "James McVinnie + Eliza McCarthy",
+      "start": "2027-02-27T12:00:00-05:00",
+      "end": null,
+      "venue": "Metropolitan Museum of Art",
+      "address": "Metropolitan Museum of Art, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/476471-james-mcvinnie-eliza-mccarthy-metropolitan-museum-of-art",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -10441,21 +10696,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "bb7c75416c6971b82bea287988e9@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "481211",
-      "title": "Layz + Samplifire + MVRDA",
-      "start": "2027-02-27T23:00:00-05:00",
-      "end": null,
-      "venue": "The Brooklyn Monarch",
-      "address": "The Brooklyn Monarch, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/481211-layz-samplifire-mvrda-the-brooklyn-monarch",
-      "description": "Free show",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "2b285a058f60d9e924a2110c41f5@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483140",
@@ -10467,6 +10707,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483140-escape-the-fate-the-word-alive-eyes-set-to-kill-the-haunt-renesans-the-brooklyn-monarch",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "bb7c75416c6971b82bea287988e9@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "481211",
+      "title": "Layz + Samplifire + MVRDA",
+      "start": "2027-02-27T23:00:00-05:00",
+      "end": null,
+      "venue": "The Brooklyn Monarch",
+      "address": "The Brooklyn Monarch, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/481211-layz-samplifire-mvrda-the-brooklyn-monarch",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -10591,21 +10846,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "d2b452e339b57dcc07a2253af554@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484122",
-      "title": "esperanza spalding",
-      "start": "2027-02-28T22:00:00-05:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484122-esperanza-spalding-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "6b613f0df2e3b2933f7de802dd0a@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484121",
@@ -10617,6 +10857,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484121-esperanza-spalding-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "d2b452e339b57dcc07a2253af554@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484122",
+      "title": "esperanza spalding",
+      "start": "2027-02-28T22:00:00-05:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484122-esperanza-spalding-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -10977,7 +11232,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/479623-michael-shannon-jason-narducy-and-friends-brooklyn-steel",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -11202,21 +11457,6 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/480966-darcy-jer-gramercy-theatre",
-      "description": "Free show",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "37bbc60daa1516869dc430a6618f@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483675",
-      "title": "Käärijä",
-      "start": "2027-03-06T22:00:00-05:00",
-      "end": null,
-      "venue": "Irving Plaza",
-      "address": "Irving Plaza, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483675-kaarija-irving-plaza",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -11232,6 +11472,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/480594-kaarija-irving-plaza",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "37bbc60daa1516869dc430a6618f@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "483675",
+      "title": "Käärijä",
+      "start": "2027-03-06T22:00:00-05:00",
+      "end": null,
+      "venue": "Irving Plaza",
+      "address": "Irving Plaza, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/483675-kaarija-irving-plaza",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -11431,21 +11686,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "8927c84b4034fc4d7e9b735175e5@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "482477",
-      "title": "Carissa's Wierd",
-      "start": "2027-03-08T21:30:00-05:00",
-      "end": null,
-      "venue": "Baby's All Right",
-      "address": "Baby's All Right, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/482477-carissa-s-wierd-baby-s-all-right",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "7b9a3ea329a9eba3da92f99dbe27@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "482374",
@@ -11457,6 +11697,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482374-carissa-s-wierd-baby-s-all-right",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "8927c84b4034fc4d7e9b735175e5@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "482477",
+      "title": "Carissa's Wierd",
+      "start": "2027-03-08T21:30:00-05:00",
+      "end": null,
+      "venue": "Baby's All Right",
+      "address": "Baby's All Right, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/482477-carissa-s-wierd-baby-s-all-right",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -11626,6 +11881,21 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "484ebf8aefbbdf4ade55dc259b3b@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484502",
+      "title": "Lake Street Dive + Snacktime",
+      "start": "2027-03-10T20:00:00-05:00",
+      "end": null,
+      "venue": "Loew's Jersey Theatre",
+      "address": "Loew's Jersey Theatre, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484502-lake-street-dive-snacktime-loew-s-jersey-theatre",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "5b7f21f6f10432a93171bd6348f6@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "482308",
@@ -11712,7 +11982,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481922-knapsack-iron-chic-her-head-s-on-fire-le-poisson-rouge",
-      "description": "All Ages",
+      "description": "Free show; All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -11952,7 +12222,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483207-overpass-union-pool",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -12241,21 +12511,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "a630013387214d9bf31415668624@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "473176",
-      "title": "Strongboi + Salami Rose Joe Louis",
-      "start": "2027-03-14T19:00:00-04:00",
-      "end": null,
-      "venue": "Warsaw",
-      "address": "Warsaw, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/473176-strongboi-salami-rose-joe-louis-warsaw",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "28098091971ec40d0f73f27209f8@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "480871",
@@ -12267,6 +12522,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/480871-raleigh-ritchie-warsaw",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "a630013387214d9bf31415668624@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "473176",
+      "title": "Strongboi + Salami Rose Joe Louis",
+      "start": "2027-03-14T19:00:00-04:00",
+      "end": null,
+      "venue": "Warsaw",
+      "address": "Warsaw, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/473176-strongboi-salami-rose-joe-louis-warsaw",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -12406,21 +12676,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "ec4bde310f10779020b19cea19df@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484113",
-      "title": "Talib Kweli",
-      "start": "2027-03-16T18:00:00-04:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484113-talib-kweli-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "bfaf0286c2dd4ae348b981b8ec03@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484114",
@@ -12432,6 +12687,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484114-talib-kweli-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "ec4bde310f10779020b19cea19df@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484113",
+      "title": "Talib Kweli",
+      "start": "2027-03-16T17:00:00-04:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484113-talib-kweli-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -12462,7 +12732,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/479328-games-we-play-bears-in-trees-gramercy-theatre",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -12586,21 +12856,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "801f8f026c305c9c22fe5c1a4e52@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484115",
-      "title": "Talib Kweli",
-      "start": "2027-03-17T18:00:00-04:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484115-talib-kweli-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "5c00207a72fba7f2319ea8db4409@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484116",
@@ -12612,6 +12867,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484116-talib-kweli-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "801f8f026c305c9c22fe5c1a4e52@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484115",
+      "title": "Talib Kweli",
+      "start": "2027-03-17T18:00:00-04:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484115-talib-kweli-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -12702,7 +12972,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483627-phoebe-bridgers-paper-wings-prudential-center",
-      "description": "Free show; All Ages",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -13212,7 +13482,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483787-adam-doleac-bowery-ballroom",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -13452,7 +13722,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484077-elias-mercury-lounge",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -13816,21 +14086,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "7729ec4aed17b6c9f378aa407f9e@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484369",
-      "title": "Rockie Rode",
-      "start": "2027-03-25T21:00:00-04:00",
-      "end": null,
-      "venue": "Mercury Lounge",
-      "address": "Mercury Lounge, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484369-rockie-rode-mercury-lounge",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "829963a866c48d508a777105b6ca@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484074",
@@ -13842,6 +14097,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484074-benjamin-steer-mercury-lounge",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "7729ec4aed17b6c9f378aa407f9e@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484369",
+      "title": "Rockie Rode",
+      "start": "2027-03-25T21:00:00-04:00",
+      "end": null,
+      "venue": "Mercury Lounge",
+      "address": "Mercury Lounge, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484369-rockie-rode-mercury-lounge",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -13962,7 +14232,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484019-doom-gong-the-realm-of-possibility-elsewhere",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -14202,22 +14472,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/480551-christian-kuria-le-poisson-rouge",
-      "description": "Free show; All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "89977d622f524101fdbc8cbbe876@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484075",
-      "title": "Martin Luke Brown",
-      "start": "2027-03-27T18:00:00-04:00",
-      "end": null,
-      "venue": "Mercury Lounge",
-      "address": "Mercury Lounge, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484075-martin-luke-brown-mercury-lounge",
-      "description": "",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -14232,6 +14487,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484076-ricky-chilton-mercury-lounge",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "89977d622f524101fdbc8cbbe876@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484075",
+      "title": "Martin Luke Brown",
+      "start": "2027-03-27T18:00:00-04:00",
+      "end": null,
+      "venue": "Mercury Lounge",
+      "address": "Mercury Lounge, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484075-martin-luke-brown-mercury-lounge",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -14300,7 +14570,7 @@
       "source": "oh-my-rockness",
       "source_id": "483413",
       "title": "Christeene",
-      "start": "2027-03-28T20:30:00-04:00",
+      "start": "2027-03-28T19:30:00-04:00",
       "end": null,
       "venue": "Joe's Pub",
       "address": "Joe's Pub, New York, NY",
@@ -14712,7 +14982,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483407-memo-pst-tv-eye",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -14952,7 +15222,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/478580-beirut-brooklyn-steel",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -15462,7 +15732,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484341-sylvie-bowery-ballroom",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -15470,7 +15740,7 @@
       "source": "oh-my-rockness",
       "source_id": "484141",
       "title": "Spencer Sutherland",
-      "start": "2027-04-07T19:00:00-04:00",
+      "start": "2027-04-07T18:00:00-04:00",
       "end": null,
       "venue": "Gramercy Theatre",
       "address": "Gramercy Theatre, New York, NY",
@@ -15702,7 +15972,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/481957-rec-hall-baby-s-all-right",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -16212,7 +16482,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/478949-brad-mehldau-trio-92ny",
-      "description": "All Ages",
+      "description": "Free show; All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -16369,14 +16639,14 @@
     "9aed9bf8f4850da69dad2bc75baf@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "482987",
-      "title": "Dummy + Touch Girl Apple Blossom",
+      "title": "Dummy + Touch Girl Apple Blossom + Chronophage",
       "start": "2027-04-15T21:30:00-04:00",
       "end": null,
       "venue": "Night Club 101",
       "address": "Night Club 101, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/482987-dummy-touch-girl-apple-blossom-night-club-101",
+      "url": "https://www.ohmyrockness.com/shows/482987-dummy-touch-girl-apple-blossom-chronophage-night-club-101",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -16452,7 +16722,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483581-toy-factory-project-beacon-theatre",
-      "description": "Free show; All Ages",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -16801,21 +17071,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "9f638429f9986191b8d637dd1c1f@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "482983",
-      "title": "Dylan Chambers",
-      "start": "2027-04-18T21:30:00-04:00",
-      "end": null,
-      "venue": "Baby's All Right",
-      "address": "Baby's All Right, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/482983-dylan-chambers-baby-s-all-right",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "75fbbd008c1e29083e2a00470634@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484136",
@@ -16827,6 +17082,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484136-nico-play-baby-s-all-right",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "9f638429f9986191b8d637dd1c1f@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "482983",
+      "title": "Dylan Chambers",
+      "start": "2027-04-18T21:30:00-04:00",
+      "end": null,
+      "venue": "Baby's All Right",
+      "address": "Baby's All Right, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/482983-dylan-chambers-baby-s-all-right",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -16962,7 +17232,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482363-tony-hadley-of-spandau-ballet-le-poisson-rouge",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -17202,7 +17472,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482586-cursive-le-poisson-rouge",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -17521,21 +17791,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "f3415f2fc3c5450aff86bc009e35@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "481772",
-      "title": "Kaylee Rose",
-      "start": "2027-04-24T21:00:00-04:00",
-      "end": null,
-      "venue": "Mercury Lounge",
-      "address": "Mercury Lounge, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/481772-kaylee-rose-mercury-lounge",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "8ce750c3d2954e2de0b1c88f6c3b@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "483565",
@@ -17547,6 +17802,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483565-meldrop-mercury-lounge",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "f3415f2fc3c5450aff86bc009e35@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "481772",
+      "title": "Kaylee Rose",
+      "start": "2027-04-24T21:00:00-04:00",
+      "end": null,
+      "venue": "Mercury Lounge",
+      "address": "Mercury Lounge, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/481772-kaylee-rose-mercury-lounge",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -17712,7 +17982,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484002-mike-watt-the-missingmen-baby-s-all-right",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -17952,7 +18222,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/483176-babes-in-canyon-smokey-brights-camp-bedford-bowery-palace",
-      "description": "Free show",
+      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -18462,7 +18732,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484132-zouz-tv-eye",
-      "description": "",
+      "description": "Free show",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -18702,7 +18972,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482789-the-radio-dept-warsaw",
-      "description": "Free show; All Ages",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -18841,21 +19111,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "3d853529b1f06388519f4366c8b9@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484111",
-      "title": "Moor Mother + Irreversible Entanglements",
-      "start": "2027-05-12T18:00:00-04:00",
-      "end": null,
-      "venue": "Blue Note",
-      "address": "Blue Note, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484111-moor-mother-irreversible-entanglements-blue-note",
-      "description": "All Ages",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "8f8efbb6507e0f0e06f8fd4dc3a0@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "484112",
@@ -18867,6 +19122,21 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484112-moor-mother-irreversible-entanglements-blue-note",
+      "description": "All Ages",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3d853529b1f06388519f4366c8b9@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484111",
+      "title": "Moor Mother + Irreversible Entanglements",
+      "start": "2027-05-12T18:00:00-04:00",
+      "end": null,
+      "venue": "Blue Note",
+      "address": "Blue Note, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484111-moor-mother-irreversible-entanglements-blue-note",
       "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -19212,7 +19482,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482792-kingfishr-the-rooftop-at-pier-17",
-      "description": "All Ages",
+      "description": "Free show; All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -19452,7 +19722,7 @@
       "city": "New York",
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/484055-here-come-the-mummies-sony-hall",
-      "description": "Free show; All Ages",
+      "description": "All Ages",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -19873,23 +20143,8 @@
       "organizer": "Oh My Rockness listing",
       "url": "https://www.ohmyrockness.com/shows/482009-eli-escobar-public-records",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "6f27500a2909a0f4d4bb9009553a@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "478882",
-      "title": "Joshua Idehen",
-      "start": "2027-01-28T21:30:00-05:00",
-      "end": null,
-      "venue": "Baby's All Right",
-      "address": "Baby's All Right, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/478882-joshua-idehen-baby-s-all-right",
-      "description": "",
       "status": "CANCELLED",
-      "missing_runs": 3
+      "missing_runs": 2
     },
     "4528631e56541aa3414aad2d2123@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -19904,7 +20159,7 @@
       "url": "https://www.ohmyrockness.com/shows/482861-the-illustrious-blacks-analog-soul-kim-anh-public-records",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 10
+      "missing_runs": 11
     },
     "96d576d2192dc86afc9e74151986@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -19919,7 +20174,7 @@
       "url": "https://www.ohmyrockness.com/shows/484025-the-naked-heroes-dj-cx-kidtronik-dj-sal-paradise-dj-union-pool",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 11
+      "missing_runs": 12
     },
     "bc1cb06ee876bf1000db42162875@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -19934,7 +20189,7 @@
       "url": "https://www.ohmyrockness.com/shows/481474-klangkarussell-elsewhere",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 14
+      "missing_runs": 15
     },
     "5265644a775a32f4b8801e65b431@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -19949,7 +20204,7 @@
       "url": "https://www.ohmyrockness.com/shows/479639-danz-cm-mercury-lounge",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "99740fea153ad376bb051d4881e9@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -19964,7 +20219,7 @@
       "url": "https://www.ohmyrockness.com/shows/480756-ov-sulfur-sable-hills-the-crimson-armada-cabal-le-poisson-rouge",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 15
+      "missing_runs": 16
     },
     "ff957bcfcfc6e28f6f47affb3e34@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -19979,7 +20234,7 @@
       "url": "https://www.ohmyrockness.com/shows/482988-paloma-morphy-night-club-101",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 24
+      "missing_runs": 25
     },
     "e536daf6e6948e90cadabd7ca9dd@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -19994,7 +20249,7 @@
       "url": "https://www.ohmyrockness.com/shows/480085-torture-and-the-desert-spiders-berlin",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 25
+      "missing_runs": 26
     },
     "4f7de9cdebff2ec113d8f6ed9413@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20009,7 +20264,7 @@
       "url": "https://www.ohmyrockness.com/shows/483392-the-man-the-myth-the-meatslab-night-club-101",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 26
+      "missing_runs": 27
     },
     "3de18a1aa2927da19e0a1420d65d@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20024,7 +20279,7 @@
       "url": "https://www.ohmyrockness.com/shows/476207-dead-boys-blacklist-union-the-meadows",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 88
+      "missing_runs": 89
     },
     "5ceec1e53ab2fdf5f424b89f66a8@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20039,7 +20294,7 @@
       "url": "https://www.ohmyrockness.com/shows/477927-isabel-van-gelder-mercury-lounge",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 89
+      "missing_runs": 90
     },
     "dac3a9c3e2bc3ddf6ffc9c82826b@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20054,7 +20309,7 @@
       "url": "https://www.ohmyrockness.com/shows/481182-them-i-baby-s-all-right",
       "description": "All Ages",
       "status": "CANCELLED",
-      "missing_runs": 117
+      "missing_runs": 118
     }
   }
 }
