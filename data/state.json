@@ -1,126 +1,6 @@
 {
-  "updated": "2026-12-29T15:23:15.356387-05:00",
+  "updated": "2026-12-30T02:05:55.972879-05:00",
   "events": {
-    "8e97b55e11d24a68d31c9808a729@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483620",
-      "title": "Absolutely Not + Second Adolescence",
-      "start": "2026-12-29T19:00:00-05:00",
-      "end": null,
-      "venue": "Berlin",
-      "address": "Berlin, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483620-absolutely-not-second-adolescence-berlin",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "b3f2ee3a3d27023e8c8ce7f5055e@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483075",
-      "title": "Marc Rebillet",
-      "start": "2026-12-29T19:00:00-05:00",
-      "end": null,
-      "venue": "Bowery Ballroom",
-      "address": "Bowery Ballroom, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483075-marc-rebillet-bowery-ballroom",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "eaa40850c578ba353f59562f4d19@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "484483",
-      "title": "Hi-C + LaZygod + Lil Yawh + KidzLyfe + CLIP + Ricky Chix + BeastBoyBPD + Nico Nastii + Eliyana + ros3yy + DJ Tart + F4TALBLISS",
-      "start": "2026-12-29T22:00:00-05:00",
-      "end": null,
-      "venue": "Brooklyn Dream",
-      "address": "Brooklyn Dream, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484483-hi-c-lazygod-lil-yawh-kidzlyfe-clip-ricky-chix-beastboybpd-nico-nastii-eliyana-ros3yy-dj-tart-f4talbliss-brooklyn-dream",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "5511ad6e520660fede270c93ac1b@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483762",
-      "title": "Free Range + Jodi + Al Menne + h. pruz + Red PK + Cameron Wisch",
-      "start": "2026-12-29T19:00:00-05:00",
-      "end": null,
-      "venue": "Cassette",
-      "address": "Cassette, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483762-free-range-jodi-al-menne-h-pruz-red-pk-cameron-wisch-cassette",
-      "description": "Free show",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "208946fc9f4dff1de1edc5755fed@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483710",
-      "title": "Star's Revenge + Anna Altman + Shyness",
-      "start": "2026-12-29T19:30:00-05:00",
-      "end": null,
-      "venue": "Hart Bar",
-      "address": "Hart Bar, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483710-star-s-revenge-anna-altman-shyness-hart-bar",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "c81bc7700095cedf8666c5bd9cf2@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483429",
-      "title": "High & Mighty Brass Band",
-      "start": "2026-12-29T19:30:00-05:00",
-      "end": null,
-      "venue": "Sleepwalk",
-      "address": "Sleepwalk, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483429-high-mighty-brass-band-sleepwalk",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "8a267a88db0ee2ad36e67fc891cf@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483414",
-      "title": "Dar Williams",
-      "start": "2026-12-29T20:00:00-05:00",
-      "end": null,
-      "venue": "The Bell House",
-      "address": "The Bell House, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483414-dar-williams-the-bell-house",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "1dad778f80319efad48a222661bf@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "479683",
-      "title": "Gov't Mule",
-      "start": "2026-12-29T20:00:00-05:00",
-      "end": null,
-      "venue": "The Capitol Theatre",
-      "address": "The Capitol Theatre, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/479683-gov-t-mule-the-capitol-theatre",
-      "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "83b452ad04e0aaf18a19209018b9@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "481480",
@@ -154,14 +34,14 @@
     "5047aee51155fff753725a4b67b6@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "478207",
-      "title": "Ripe",
+      "title": "Ripe + Marissa Gamble",
       "start": "2026-12-30T21:00:00-05:00",
       "end": null,
       "venue": "Brooklyn Bowl",
       "address": "Brooklyn Bowl, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/478207-ripe-brooklyn-bowl",
+      "url": "https://www.ohmyrockness.com/shows/478207-ripe-marissa-gamble-brooklyn-bowl",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -454,14 +334,14 @@
     "adcdfcc1fc7d950be00a4bd336ec@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
       "source_id": "478208",
-      "title": "Ripe",
+      "title": "Ripe + Summerdrive",
       "start": "2026-12-31T21:00:00-05:00",
       "end": null,
       "venue": "Brooklyn Bowl",
       "address": "Brooklyn Bowl, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/478208-ripe-brooklyn-bowl",
+      "url": "https://www.ohmyrockness.com/shows/478208-ripe-summerdrive-brooklyn-bowl",
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
@@ -8285,7 +8165,7 @@
       "source": "oh-my-rockness",
       "source_id": "482561",
       "title": "Cautious Clay",
-      "start": "2027-02-13T22:00:00-05:00",
+      "start": "2027-02-13T21:00:00-05:00",
       "end": null,
       "venue": "Blue Note",
       "address": "Blue Note, New York, NY",
@@ -13115,7 +12995,7 @@
       "source": "oh-my-rockness",
       "source_id": "482039",
       "title": "Matt Nathanson",
-      "start": "2027-03-18T19:00:00-04:00",
+      "start": "2027-03-18T18:00:00-04:00",
       "end": null,
       "venue": "Gramercy Theatre",
       "address": "Gramercy Theatre, New York, NY",
@@ -13895,7 +13775,7 @@
       "source": "oh-my-rockness",
       "source_id": "483409",
       "title": "Christeene",
-      "start": "2027-03-24T19:00:00-04:00",
+      "start": "2027-03-24T18:00:00-04:00",
       "end": null,
       "venue": "Joe's Pub",
       "address": "Joe's Pub, New York, NY",
@@ -20116,65 +19996,125 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "796de20e9459b29116af76d4d60c@nyc-indie-shows-calendar": {
+    "8e97b55e11d24a68d31c9808a729@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
-      "source_id": "483709",
-      "title": "Star's Revenge + Jake Sinclair + Josephine Network + Dan Carr",
-      "start": "2026-12-28T19:30:00-05:00",
+      "source_id": "483620",
+      "title": "Absolutely Not + Second Adolescence",
+      "start": "2026-12-29T19:00:00-05:00",
+      "end": null,
+      "venue": "Berlin",
+      "address": "Berlin, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/483620-absolutely-not-second-adolescence-berlin",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "b3f2ee3a3d27023e8c8ce7f5055e@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "483075",
+      "title": "Marc Rebillet",
+      "start": "2026-12-29T19:00:00-05:00",
+      "end": null,
+      "venue": "Bowery Ballroom",
+      "address": "Bowery Ballroom, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/483075-marc-rebillet-bowery-ballroom",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "eaa40850c578ba353f59562f4d19@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "484483",
+      "title": "Hi-C + LaZygod + Lil Yawh + KidzLyfe + CLIP + Ricky Chix + BeastBoyBPD + Nico Nastii + Eliyana + ros3yy + DJ Tart + F4TALBLISS",
+      "start": "2026-12-29T22:00:00-05:00",
+      "end": null,
+      "venue": "Brooklyn Dream",
+      "address": "Brooklyn Dream, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/484483-hi-c-lazygod-lil-yawh-kidzlyfe-clip-ricky-chix-beastboybpd-nico-nastii-eliyana-ros3yy-dj-tart-f4talbliss-brooklyn-dream",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "5511ad6e520660fede270c93ac1b@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "483762",
+      "title": "Free Range + Jodi + Al Menne + h. pruz + Red PK + Cameron Wisch",
+      "start": "2026-12-29T19:00:00-05:00",
+      "end": null,
+      "venue": "Cassette",
+      "address": "Cassette, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/483762-free-range-jodi-al-menne-h-pruz-red-pk-cameron-wisch-cassette",
+      "description": "Free show",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "208946fc9f4dff1de1edc5755fed@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "483710",
+      "title": "Star's Revenge + Anna Altman + Shyness",
+      "start": "2026-12-29T19:30:00-05:00",
       "end": null,
       "venue": "Hart Bar",
       "address": "Hart Bar, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483709-star-s-revenge-jake-sinclair-josephine-network-dan-carr-hart-bar",
+      "url": "https://www.ohmyrockness.com/shows/483710-star-s-revenge-anna-altman-shyness-hart-bar",
       "description": "",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "b287dbdd99d83ac0d2cf4fac9498@nyc-indie-shows-calendar": {
+    "c81bc7700095cedf8666c5bd9cf2@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
-      "source_id": "484447",
-      "title": "Gavin Sultan + Robert Hughson",
-      "start": "2026-12-28T19:00:00-05:00",
-      "end": null,
-      "venue": "Night Club 101",
-      "address": "Night Club 101, New York, NY",
-      "city": "New York",
-      "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/484447-gavin-sultan-robert-hughson-night-club-101",
-      "description": "Free show",
-      "status": "CANCELLED",
-      "missing_runs": 2
-    },
-    "5dd5ac338fa061a988806bdde245@nyc-indie-shows-calendar": {
-      "source": "oh-my-rockness",
-      "source_id": "483615",
-      "title": "Mamajoe Vramajoe + Ben Hosie + Steve La Rosa",
-      "start": "2026-12-28T19:00:00-05:00",
+      "source_id": "483429",
+      "title": "High & Mighty Brass Band",
+      "start": "2026-12-29T19:30:00-05:00",
       "end": null,
       "venue": "Sleepwalk",
       "address": "Sleepwalk, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/483615-mamajoe-vramajoe-ben-hosie-steve-la-rosa-sleepwalk",
+      "url": "https://www.ohmyrockness.com/shows/483429-high-mighty-brass-band-sleepwalk",
       "description": "",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
-    "3631a3068de9f307ef18c62690bd@nyc-indie-shows-calendar": {
+    "8a267a88db0ee2ad36e67fc891cf@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
-      "source_id": "479682",
+      "source_id": "483414",
+      "title": "Dar Williams",
+      "start": "2026-12-29T20:00:00-05:00",
+      "end": null,
+      "venue": "The Bell House",
+      "address": "The Bell House, New York, NY",
+      "city": "New York",
+      "organizer": "Oh My Rockness listing",
+      "url": "https://www.ohmyrockness.com/shows/483414-dar-williams-the-bell-house",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "1dad778f80319efad48a222661bf@nyc-indie-shows-calendar": {
+      "source": "oh-my-rockness",
+      "source_id": "479683",
       "title": "Gov't Mule",
-      "start": "2026-12-28T20:00:00-05:00",
+      "start": "2026-12-29T20:00:00-05:00",
       "end": null,
       "venue": "The Capitol Theatre",
       "address": "The Capitol Theatre, New York, NY",
       "city": "New York",
       "organizer": "Oh My Rockness listing",
-      "url": "https://www.ohmyrockness.com/shows/479682-gov-t-mule-the-capitol-theatre",
+      "url": "https://www.ohmyrockness.com/shows/479683-gov-t-mule-the-capitol-theatre",
       "description": "",
-      "status": "CANCELLED",
-      "missing_runs": 2
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
     "4528631e56541aa3414aad2d2123@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20189,7 +20129,7 @@
       "url": "https://www.ohmyrockness.com/shows/482861-the-illustrious-blacks-analog-soul-kim-anh-public-records",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 13
+      "missing_runs": 14
     },
     "96d576d2192dc86afc9e74151986@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20204,7 +20144,7 @@
       "url": "https://www.ohmyrockness.com/shows/484025-the-naked-heroes-dj-cx-kidtronik-dj-sal-paradise-dj-union-pool",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 14
+      "missing_runs": 15
     },
     "bc1cb06ee876bf1000db42162875@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20219,7 +20159,7 @@
       "url": "https://www.ohmyrockness.com/shows/481474-klangkarussell-elsewhere",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 17
+      "missing_runs": 18
     },
     "5265644a775a32f4b8801e65b431@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20234,7 +20174,7 @@
       "url": "https://www.ohmyrockness.com/shows/479639-danz-cm-mercury-lounge",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 18
+      "missing_runs": 19
     },
     "99740fea153ad376bb051d4881e9@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20249,7 +20189,7 @@
       "url": "https://www.ohmyrockness.com/shows/480756-ov-sulfur-sable-hills-the-crimson-armada-cabal-le-poisson-rouge",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 18
+      "missing_runs": 19
     },
     "ff957bcfcfc6e28f6f47affb3e34@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20264,7 +20204,7 @@
       "url": "https://www.ohmyrockness.com/shows/482988-paloma-morphy-night-club-101",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 27
+      "missing_runs": 28
     },
     "e536daf6e6948e90cadabd7ca9dd@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20279,7 +20219,7 @@
       "url": "https://www.ohmyrockness.com/shows/480085-torture-and-the-desert-spiders-berlin",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 28
+      "missing_runs": 29
     },
     "4f7de9cdebff2ec113d8f6ed9413@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20294,7 +20234,7 @@
       "url": "https://www.ohmyrockness.com/shows/483392-the-man-the-myth-the-meatslab-night-club-101",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 29
+      "missing_runs": 30
     },
     "3de18a1aa2927da19e0a1420d65d@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20309,7 +20249,7 @@
       "url": "https://www.ohmyrockness.com/shows/476207-dead-boys-blacklist-union-the-meadows",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 91
+      "missing_runs": 92
     },
     "5ceec1e53ab2fdf5f424b89f66a8@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20324,7 +20264,7 @@
       "url": "https://www.ohmyrockness.com/shows/477927-isabel-van-gelder-mercury-lounge",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 92
+      "missing_runs": 93
     },
     "dac3a9c3e2bc3ddf6ffc9c82826b@nyc-indie-shows-calendar": {
       "source": "oh-my-rockness",
@@ -20339,7 +20279,7 @@
       "url": "https://www.ohmyrockness.com/shows/481182-them-i-baby-s-all-right",
       "description": "All Ages",
       "status": "CANCELLED",
-      "missing_runs": 120
+      "missing_runs": 121
     }
   }
 }
